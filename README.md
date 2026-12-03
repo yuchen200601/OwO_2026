@@ -1,2 +1,2 @@
 # Private_Satellite-Digital-Application-Innovation-Competition
-作業系統與系統程式_衛星數位應用創新大賽_第四組_私有
+作業系統與系統程式_第四組
